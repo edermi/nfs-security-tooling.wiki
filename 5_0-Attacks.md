@@ -1,0 +1,1 @@
+Attacks described in this chapter have been tested mostly against misconfigured Linux systems.
